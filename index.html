@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON X</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #090810; color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 24px; background: #171323;
+      border-bottom: 1px solid #783cff;
+    }
+    .logo { font-size: 32px; font-weight: 800; color: #a879ff; }
+    main { max-width: 850px; margin: auto; padding: 22px; }
+    h2 { color: #bd9aff; }
+    .card {
+      background: #171323; border: 1px solid #6034a5;
+      border-radius: 15px; padding: 20px; margin: 15px 0;
+    }
+    button, select {
+      background: #783cff; color: white; border: 0;
+      padding: 12px 16px; border-radius: 9px; font-weight: bold;
+    }
+    select { background: #252034; border: 1px solid #783cff; }
+    .status { color: #65ff9a; }
+    footer { text-align: center; color: #888; padding: 25px; }
+    .note { color: #c9c2d8; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NEON X</div>
+    <p>ANDROID GAMING EMULATOR — DEVELOPMENT EDITION</p>
+  </header>
+  <main>
+    <h2>Игровой центр</h2>
+    <section class="card">
+      <h3>Мой эмулятор</h3>
+      <p class="status">● Интерфейс готов</p>
+      <p>NEON X Development Edition</p>
+      <button onclick="alert('Android-движок ещё разрабатывается. Это пока демонстрационный интерфейс.')">Запустить</button>
+      <p class="note">Кнопка пока демонстрационная: Android-движок ещё не подключён.</p>
+    </section>
+    <section class="card">
+      <h3>Настройки производительности</h3>
+      <p>Частота кадров (целевое значение)</p>
+      <select id="fps">
+        <option>60 FPS</option><option>90 FPS</option>
+        <option>120 FPS</option><option selected>144 FPS</option>
+      </select>
+      <p>Разрешение</p>
+      <select id="resolution">
+        <option>1280×720</option><option>1920×1080</option>
+        <option selected>2560×1440</option><option>3840×2160 (4K)</option>
+      </select>
+    </section>
+    <section class="card">
+      <h3>Графика</h3>
+      <p>Режим графики</p>
+      <select id="graphics">
+        <option>Баланс</option><option>Высокая</option>
+        <option>Картофельная</option>
+      </select>
+    </section>
+    <section class="card">
+      <h3>Конфигурация целевого ПК</h3>
+      <p>Процессор: AMD Ryzen 7 5700X</p>
+      <p>Видеокарта: AMD Radeon RX 7600</p>
+      <p>Оперативная память: 16 GB</p>
+      <p class="note">Выбранные значения пока отображаются только в интерфейсе и не меняют FPS или разрешение игры.</p>
+    </section>
+  </main>
+  <footer>NEON X © 2026</footer>
+</body>
+</html>
